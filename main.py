@@ -7,7 +7,7 @@ makes no network calls, and reads no clock or random input.
 
 import os
 
-LINE = "At 11:58 my printer finally read my essay and refused to be an accomplice."
+EXCUSE = "At 11:58 my printer finally read my essay and refused to be an accomplice."
 
 
 def main() -> int:
@@ -15,9 +15,9 @@ def main() -> int:
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+        f.write(EXCUSE + "\n")
     os.chmod(path, 0o644)
-    print(LINE)
+    print(EXCUSE)
     return 0
 
 
